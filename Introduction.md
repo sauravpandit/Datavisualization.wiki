@@ -1,0 +1,8 @@
+Welcome to the Datavisualization wiki!
+http://www.vizwiz.com/2013/01/alberto-cairo-three-steps-to-become.html
+http://www.storytellingwithdata.com/
+5 Key point of data visualization.
+1. Understand the context of Data: In today's world the data are coming from heterogeneous sources. We have to identify the different sources to understand what type of graph we will use.
+2. Try to cut off the data load : We have to understand that what data we want to show from the pile of data. 
+3. Tell story : Data visualization is like photography. You have to tell a story. 
+4. Understand the purpose: Always ask why? The need of customer is where we will start.
