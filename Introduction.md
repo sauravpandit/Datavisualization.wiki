@@ -19,3 +19,5 @@ Step involve in Data Visualization
 Difference EDA Data visualization?
 EDA is between you and your data when you are not trying to conveying any message to outer world but Data visualization is between you and your audience.
 Try plotting some basic data and from that lesson change your strategy.
+
+https://www.youtube.com/watch?v=jbkSRLYSojo
