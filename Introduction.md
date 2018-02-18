@@ -6,3 +6,16 @@ http://www.storytellingwithdata.com/
 2. Try to cut off the data load : We have to understand that what data we want to show from the pile of data. 
 3. Tell story : Data visualization is like photography. You have to tell a story. 
 4. Understand the purpose: Always ask why? The need of customer is where we will start.
+
+Step involve in Data Visualization
+1. Aquire
+2. Parse
+3. Filter
+4. Mine
+5. Represent
+6. Refine
+7. Interact
+
+Difference EDA Data visualization?
+EDA is between you and your data when you are not trying to conveying any message to outer world but Data visualization is between you and your audience.
+Try plotting some basic data and from that lesson change your strategy.
