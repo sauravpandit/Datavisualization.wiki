@@ -21,3 +21,4 @@ EDA is between you and your data when you are not trying to conveying any messag
 Try plotting some basic data and from that lesson change your strategy.
 
 https://www.youtube.com/watch?v=jbkSRLYSojo
+https://www.targetprocess.com/articles/visual-encoding/
