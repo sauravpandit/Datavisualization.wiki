@@ -1,3 +1,8 @@
+# What is data visualization?
+It is way to present information using images. Picture worth thousand words. It basically helps user to find pattern in data by seeing it in real time. A great book on data visualization
+BOOK : Visual Display of Quantitative information.
+
+
 Welcome to the Datavisualization wiki!
 http://www.vizwiz.com/2013/01/alberto-cairo-three-steps-to-become.html
 http://www.storytellingwithdata.com/
