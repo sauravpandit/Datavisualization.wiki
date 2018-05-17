@@ -25,7 +25,7 @@ We are analyzing the above graph and we have used the following to visually enco
 * Total Population  : Size
 * Geographical Region : Color
 * Time : Animation
-X,Y axis gives us positional data which is very accurate. We call it **planner** Valerie. The issue is we can re-present only two entity. It's limitation of planner data. We can use another axis like Z but 3D model does not perceive our eyes very well. It is the point where we use **retinal** variable.
+X,Y axis gives us positional data which is very accurate. We call it **planner** variable. The issue is we can re-present only two entity. It's limitation of planner data. We can use another axis like Z but 3D model does not perceive our eyes very well. It is the point where we use **retinal** variable.
 A retinal variable could be shape, size, shade, texture and color hue.
 **Stephen Few's** article on [ Rules for Using Encodings in Graphs](http://www.perceptualedge.com/articles/b-eye/encoding_values_in_graph.pdf)
 
