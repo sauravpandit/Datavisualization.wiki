@@ -27,3 +27,7 @@ Try plotting some basic data and from that lesson change your strategy.
 
 https://www.youtube.com/watch?v=jbkSRLYSojo
 https://www.targetprocess.com/articles/visual-encoding/
+
+A book on design pattern
+https://addyosmani.com/resources/essentialjsdesignpatterns/book/
+
