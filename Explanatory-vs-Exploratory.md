@@ -1,3 +1,5 @@
+Exploratory data visualization is about different method you can apply to convey message. It's between you and your data. it is the time when you are exploring many method of visualization.
+Explanatory is when you are actually presenting it to the user. 
 # Anscombe's_quartet
 The plots were constructed in 1973 by the statistician Francis Anscombe to demonstrate both the importance of graphing data before analyzing it and the effect of outliers on statistical properties.
 https://en.wikipedia.org/wiki/Anscombe's_quartet
