@@ -8,3 +8,8 @@ Nathan's Yau summarizes the findings of the paper and provides sound advice for 
 Keep in mind this list isn’t meant to be a definitive answer on what to use and what not to in your data graphics.
 
 Cleveland and McGill note, “The ordering does not result in a precise prescription for displaying data but rather is a framework within which to work.” -Nathan Yau
+
+[Decomposing Visualizations Examples](http://www.targetprocess.com/articles/visual-encoding.html)
+According to the above article retinal variables are most effective. While there's some critique about the effectiveness of retinal variables, most specialists find them useful.
+
+[The Facebook Offering: How it Compares](http://www.nytimes.com/interactive/2012/05/17/business/dealbook/how-the-facebook-offering-compares.html?_r=0)
