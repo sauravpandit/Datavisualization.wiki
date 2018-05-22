@@ -13,3 +13,10 @@ Cleveland and McGill note, “The ordering does not result in a precise prescrip
 According to the above article retinal variables are most effective. While there's some critique about the effectiveness of retinal variables, most specialists find them useful.
 
 [The Facebook Offering: How it Compares](http://www.nytimes.com/interactive/2012/05/17/business/dealbook/how-the-facebook-offering-compares.html?_r=0)
+It is an example of good visual encoding.
+They have mainly used x-position, y-position, shape, size and color to present the information. 
+Here they have used y-position and size to display single variable I.P.O size. This scenario is known as double encoding.
+x-position and color has been used to encode the year of initial offering. 
+The main goal of this graph is to use positional variable to convey most important information.    
+Shape does not encode any special information but we need it for bubble chart.
+They have used another encoding which is opacity, it also does not stand for any variable but helps us to understand relative comparison.
