@@ -1,5 +1,7 @@
 SVG is XML like language which helps us to create graphics in web. It was long time the specification was available but browser support was not much available. It helps us to draw line and curve to create image using code and also to modify existing image.
 
+[SVG Tutorial by Mozila](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
+
 SVG came about in 1999 after several competing formats had been submitted to the W3C and failed to be fully ratified. While the specification has been around for quite a while, browser adoption has been fairly slow, and so there is not a lot of SVG content being used on the web right now (as of 2009). Even the implementations that are available often are not as fast as competing technologies like [HTML5 Canvas](https://developer.mozilla.org/en-US/HTML/Canvas) or Adobe Flash as a full application interface. SVG does offer benefits over both implementations, some of which include having a [DOM interface](https://developer.mozilla.org/en-US/docs/Web/API) available for it, and not requiring third-party extensions. Whether or not to use it often depends on your specific use case 
 
 SVG provides elements for circles, rectangles, and simple and complex curves. A simple SVG document consists of nothing more than the [\<svg\>](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/svg) root element and several basic shapes that build a graphic together. In addition there is the [\<g\>](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/g) element, which is used to group several basic shapes together.
