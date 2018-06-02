@@ -31,3 +31,7 @@ https://www.targetprocess.com/articles/visual-encoding/
 A book on design pattern
 https://addyosmani.com/resources/essentialjsdesignpatterns/book/
 
+Oracle tutorial.
+[Oracle Basic](https://www.youtube.com/watch?v=xofpqdU3cD4)
+SQL-PLSQL
+[PL-SQL](https://www.youtube.com/channel/UCxG8X3oiBsqTKFhrk53AfXw)
