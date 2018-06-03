@@ -9,4 +9,5 @@ Now, scale is mathematical concept, in order to render scale on screen we have t
 
 The above code is mapping domain value starting from 15 to 90, to a range 250 to 0. 
 We have mapped 15 domain value to 250 pixel value and 90 domain value to 0 pixel value. This mapping is totally reverse of what we know as our paper graph. As we have told before that D3 coordinate start from top-left corner and Y axis grow downward. Using the above code we are creating Y axis and to provide same look and feel of our paper graph we are mapping highest domain value to lowest range value. We will get a function as return from the above code.       
-  
+
+ 
