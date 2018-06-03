@@ -14,5 +14,6 @@ D3 support chaining like jquery.
 
 `d3.select('.navbar').style('background-color','#757c81')`
 
-[How Selections Work](https://bost.ocks.org/mike/selection/) 
+[How Selections Work](https://bost.ocks.org/mike/selection/)
+ 
 [D3 select basic](https://bost.ocks.org/mike/d3/workshop/#2)
