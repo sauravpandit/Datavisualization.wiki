@@ -35,3 +35,20 @@ Oracle tutorial.
 [Oracle Basic](https://www.youtube.com/watch?v=xofpqdU3cD4)
 SQL-PLSQL
 [PL-SQL](https://www.youtube.com/channel/UCxG8X3oiBsqTKFhrk53AfXw)
+
+Data Visualization article
+http://www.thefunctionalart.com/
+
+http://visualisingdata.com/
+
+http://www.storytellingwithdata.com/
+
+http://helpmeviz.com/
+
+http://d3js.org/
+
+http://www.tableausoftware.com/public/
+
+http://raw.densitydesign.org/
+
+http://www.adobe.com/products/illustrator.html
