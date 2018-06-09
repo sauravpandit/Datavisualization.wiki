@@ -1,3 +1,4 @@
+Data visualization that tell a story or convey information are considered to be Explanatory while Data visualization that let you discover trends or pattern in a data set are called Exploratory graphics. 
 Exploratory data visualization is about different method you can apply to convey message. It's between you and your data. it is the time when you are exploring many method of visualization.
 Explanatory is when you are actually presenting it to the user. 
 # Anscombe's_quartet
