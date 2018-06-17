@@ -52,3 +52,11 @@ http://www.tableausoftware.com/public/
 http://raw.densitydesign.org/
 
 http://www.adobe.com/products/illustrator.html
+
+[ Effective Chart Design](http://www.perceptualedge.com/images/Effective_Chart_Design.pdf)
+
+[Selecting the Right Chart Type](http://www.perceptualedge.com/articles/ie/the_right_graph.pdf)
+
+[Chart Suggestions](http://extremepresentation.typepad.com/.shared/image.html?/photos/uncategorized/choosing_a_good_chart.jpg)
+
+[When to use stacked bar charts](http://solomonmessing.wordpress.com/2014/10/11/when-to-use-stacked-barcharts/)
