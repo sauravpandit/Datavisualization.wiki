@@ -60,3 +60,5 @@ http://www.adobe.com/products/illustrator.html
 [Chart Suggestions](http://extremepresentation.typepad.com/.shared/image.html?/photos/uncategorized/choosing_a_good_chart.jpg)
 
 [When to use stacked bar charts](http://solomonmessing.wordpress.com/2014/10/11/when-to-use-stacked-barcharts/)
+
+[Box Plots explained](http://www.physics.csbsju.edu/stats/box2.html)
