@@ -20,3 +20,7 @@ x-position and color has been used to encode the year of initial offering.
 The main goal of this graph is to use positional variable to convey most important information.    
 Shape does not encode any special information but we need it for bubble chart.
 They have used another encoding which is opacity, it also does not stand for any variable but helps us to understand relative comparison.
+
+[Rules for Using Color](http://www.perceptualedge.com/articles/visual_business_intelligence/rules_for_using_color.pdf)
+
+[Info_vis](https://vcglab.org/gvi-files/infovis2011_slides.pdf)
