@@ -1,4 +1,4 @@
-Udemy data Visualization
+# Mastering Data Visualization
 
 # Lecture1: Introduction
 D3 is javascript library to create Data visualization.
