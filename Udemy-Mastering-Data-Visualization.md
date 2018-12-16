@@ -19,3 +19,13 @@ He collected a series of photograph of running horse to check above hypothesis h
 A few sites where we can see data visualization
 * [Reddit Dataisbeautiful](https://reddit.com/r/dataisbeautiful)
 * [Flowingdata](https://flowingdata.com/)
+
+#Lecture 4: The Power of D3
+
+**Flexibility** : D3 does do not give you pre-defined charts like other library. It gives you way to bind data with element.
+
+**Elegance** : D3 can handle huge volume of data and as it bind data directly with DOM it's very easy to handle transition.
+
+**Community** : D3 has great support of community driven solution. It has lot of ready to use plugin and it is easy to get answer if you stuck at some point.
+
+[udemy-d3](https://github.com/adamjanes/udemy-d3)
