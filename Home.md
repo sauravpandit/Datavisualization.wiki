@@ -17,5 +17,5 @@ He collected a series of photograph of running horse to check above hypothesis h
 
 # Lecture3:
 A few sites where we can see data visualization
-[Reddit Dataisbeautiful](https://reddit.com/r/dataisbeautiful)
-[Flowingdata](https://flowingdata.com/)
+* [Reddit Dataisbeautiful](https://reddit.com/r/dataisbeautiful)
+* [Flowingdata](https://flowingdata.com/)
